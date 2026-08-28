@@ -17,7 +17,7 @@ export const projects = [
       "Database integration",
       "REST API communication",
     ],
-    githubUrl: "https://github.com/srivaishnavikanakaraj/Mini_CRM",
+    githubUrl: "https://github.com/srivaishnavikanakaraj/mini-crm-project",
     liveUrl: "https://mini-crm-project-rust.vercel.app",
   },
   {
@@ -40,4 +40,4 @@ export const projects = [
   },
 ];
 
-export const projectFilters = ['All', 'Full Stack', 'Frontend', 'AI']
+export const projectFilters = ["All", "Full Stack", "Frontend", "AI"];
